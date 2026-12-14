@@ -2,7 +2,7 @@
   <PropertyGroup>
     <TargetFrameworks>netstandard2.0;net8.0</TargetFrameworks>
     <PackageId>Mightys.Pulse</PackageId>
-    <Version>0.9.8</Version>
+    <Version>1.0.0</Version>
     <Title>MightyS Pulse for .NET</Title>
     <Authors>MightyS Team</Authors>
     <Copyright>Copyright (c) MightyS Team 2026</Copyright>
@@ -14,7 +14,7 @@
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <PackageReadmeFile>README.md</PackageReadmeFile>
     <PackageIcon>icon.png</PackageIcon>
-    <PackageReleaseNotes>Session length: the SDK reports when the app goes to the background, so sessions show their real length. `pulse.app_backgrounded` is on by default and does not count toward your plan.</PackageReleaseNotes>
+    <PackageReleaseNotes>First stable release. No change to the public API, defaults or wire format since 0.9.8. From now on, breaking changes come only in a new major version. Migrating from 0.9.x: change the version number only.</PackageReleaseNotes>
     <IncludeSymbols>true</IncludeSymbols>
     <SymbolPackageFormat>snupkg</SymbolPackageFormat>
     <EmbedUntrackedSources>true</EmbedUntrackedSources>

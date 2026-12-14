@@ -17,7 +17,7 @@ dotnet add package Mightys.Pulse
 or in a project file:
 
 ```xml
-<PackageReference Include="Mightys.Pulse" Version="0.9.8" />
+<PackageReference Include="Mightys.Pulse" Version="1.0.0" />
 ```
 
 ## Quick start
